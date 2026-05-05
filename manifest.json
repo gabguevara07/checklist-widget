@@ -1,0 +1,12 @@
+{
+  "name": "DXD Checklists",
+  "id": "dxd-checklists-widget",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "editorType": ["figma"],
+  "containsWidget": true,
+  "widgetApi": "1.0.0",
+  "networkAccess": {
+    "allowedDomains": ["none"]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "dxd-checklists-figma-widget",
+  "version": "1.0.0",
+  "description": "A Figma widget for creating and managing checklists",
+  "scripts": {
+    "build": "node esbuild.config.js",
+    "watch": "node esbuild.config.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.21.0"
+  }
+}
